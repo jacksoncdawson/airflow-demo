@@ -1,0 +1,17 @@
+# Python env — recreate from requirements (see below)
+.venv/
+__pycache__/
+*.pyc
+
+# Airflow: ignore all runtime state in airflow_home EXCEPT the DAGs
+/airflow_home/*
+!/airflow_home/dags/
+/airflow_home/dags/__pycache__/
+
+# Presenter-only
+RUN_SHEET.md
+SCRIPT.md
+# KAHOOT.md   ← see flag below
+
+# macOS
+.DS_Store
